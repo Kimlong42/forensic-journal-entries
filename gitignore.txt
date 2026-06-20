@@ -1,0 +1,23 @@
+# Dữ liệu thô — tải lại từ nguồn (xem scripts/download_data.sh), không commit
+data/*.csv
+data/*.xlsx
+
+# SQLite mart — sinh ra khi chạy notebook
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# OS
+.DS_Store
+Thumbs.db

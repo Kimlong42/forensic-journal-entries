@@ -1,0 +1,8 @@
+# Đã test trên Python 3.11 (WSL2 + Miniforge)
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+jupyterlab
+torch        # bản CPU đủ dùng cho autoencoder
